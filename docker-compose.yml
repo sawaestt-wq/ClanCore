@@ -1,0 +1,7 @@
+version: "3.9"
+
+services:
+  app:
+    image: alpine:latest
+    container_name: clancore-app
+    command: ["sh", "-c", "echo 'ClanCore container is running' && sleep infinity"]
